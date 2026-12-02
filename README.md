@@ -1,17 +1,15 @@
 
 <div align="center">
 
-<img src="Logo%20circular%20Instag.png" alt="Logomarca oficial Studio44 Design" width="220">
+<h1>Capitani Lab</h1>
 
-<h1>STUDIO44 DESIGN</h1>
-
-### Design • Tecnologia • Inteligência Artificial
+### Intelligent Solutions
 
 **Transformando ideias em soluções digitais.**
 
 ---
 
-Somos a **Studio44 Design**, um estúdio criativo que une
+O **Capitani Lab**, anteriormente Studio44 Design, é um estúdio criativo que une
 design, tecnologia e inovação para desenvolver soluções
 digitais personalizadas para empresas e empreendedores.
 
@@ -55,7 +53,7 @@ a MR Engenharia e Soluções.
 
 <div align="center">
 
-### STUDIO44 DESIGN
+### Capitani Lab — Intelligent Solutions
 
 **Criatividade que conecta. Tecnologia que transforma.**
 
